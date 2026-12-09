@@ -2,7 +2,7 @@
  "month": "2026-12",
  "products": {
   "Bigjigs|10274304196911": {
-   "available": true,
+   "available": false,
    "price": "6.99",
    "shop": "Bigjigs",
    "title": "NeeDoh Dream Drop Dreamy Smooth Squeeze Raindrop Squishy Fidget Toy",
@@ -532,6 +532,13 @@
    "shop": "My Small World",
    "title": "Fuzz Ball Teenie Needoh Multipack",
    "url": "https://www.mysmallworld.co.uk/products/fuzz-ball-teenie-needoh-multipack"
+  },
+  "My Small World|15088347840888": {
+   "available": false,
+   "price": "6.00",
+   "shop": "My Small World",
+   "title": "Needoh Colour Change Cube",
+   "url": "https://www.mysmallworld.co.uk/products/needoh-colour-change-cube"
   },
   "My Small World|7142444793917": {
    "available": false,
